@@ -1,0 +1,16 @@
+# Кэш и временные файлы Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Виртуальные окружения
+venv/
+.venv/
+
+# Временные файлы тестов и редакторов
+args.json
+*.retry
+.DS_Store
+.vscode/
+.idea/

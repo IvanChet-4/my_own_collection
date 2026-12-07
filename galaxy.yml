@@ -1,0 +1,21 @@
+namespace: my_own_namespace
+name: yandex_cloud_elk
+version: 1.0.0
+readme: README.md
+authors:
+  - Your Name <wokewylf-111@mail.ru>
+description: Ansible collection with custom module my_own_module and role my_own_role for creating text files.
+license:
+  - GPL-3.0-or-later
+license_file: ''
+tags:
+  - linux
+  - file
+  - custom
+dependencies: {}
+repository: https://github.com/IvanChet-4/my_own_collection
+documentation: https://github.com/IvanChet-4/my_own_collection
+homepage: https://github.com/IvanChet-4/my_own_collection
+issues: https://github.com/IvanChet-4/my_own_collection/issues
+build_ignore:
+  - "*.tar.gz"
